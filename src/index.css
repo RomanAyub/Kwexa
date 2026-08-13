@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-kurdish: 'Alexandria', 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-display: 'Cinzel', 'Playfair Display', serif;
+    --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-signature: 'Great Vibes', cursive;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-kurdish);
+  }
+
+  html[dir="ltr"] {
+    font-family: var(--font-sans);
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #050811;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #c59d48;
+  }
+}
+
+.font-kurdish {
+  font-family: 'Alexandria', 'Vazirmatn', sans-serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-outfit {
+  font-family: 'Outfit', sans-serif;
+}
+
+.font-signature {
+  font-family: 'Great Vibes', cursive;
+}
+
+/* Luxury Gold & Metallic Gradients */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #fce881 0%, #e2b755 25%, #c59d48 50%, #dfb75c 75%, #fbe790 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-btn {
+  background: linear-gradient(135deg, #e6be60 0%, #c59d48 50%, #b28630 100%);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.gold-gradient-btn:hover {
+  background: linear-gradient(135deg, #f2cd72 0%, #d4aa55 50%, #c5983c 100%);
+  box-shadow: 0 0 25px rgba(226, 183, 85, 0.35);
+}
+
+.gold-border {
+  border-color: rgba(212, 175, 85, 0.25);
+}
+
+.gold-border-glow:hover {
+  border-color: rgba(226, 183, 85, 0.6);
+  box-shadow: 0 10px 30px -10px rgba(197, 157, 72, 0.25);
+}
+
+.luxury-card {
+  background: linear-gradient(180deg, rgba(14, 23, 42, 0.75) 0%, rgba(8, 14, 27, 0.85) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 85, 0.15);
+}
+
+.luxury-card-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.luxury-card-hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(226, 183, 85, 0.45);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7), 0 0 30px -10px rgba(212, 175, 85, 0.2);
+}
+
+.glass-nav {
+  background: rgba(5, 8, 17, 0.82);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(212, 175, 85, 0.15);
+}
+
+.gold-glow {
+  filter: drop-shadow(0 0 16px rgba(212, 175, 85, 0.4));
+}
+

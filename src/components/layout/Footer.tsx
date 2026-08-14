@@ -96,7 +96,7 @@ export const Footer: React.FC<FooterProps> = ({ content, settings, divisions }) 
             <div className="space-y-3 text-xs sm:text-sm text-slate-300">
               <a
                 href={`tel:${settings.phone}`}
-                className="flex items-center gap-2.5 hover:text-[#fce881] transition-colors dir-ltr justify-end sm:justify-start"
+                className="flex items-center gap-2.5 hover:text-[#fce881] transition-colors dir-ltr justify-start sm:justify-start"
               >
                 <Phone className="w-4 h-4 text-[#e5be60] flex-shrink-0" />
                 <span className="font-mono">{settings.phone}</span>

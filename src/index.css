@@ -2,7 +2,7 @@
 
 @layer base {
   :root {
-    --font-kurdish: 'Alexandria', 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-kurdish: 'Vazirmatn', 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     --font-display: 'Cinzel', 'Playfair Display', serif;
     --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     --font-signature: 'Great Vibes', cursive;
@@ -34,7 +34,7 @@
 }
 
 .font-kurdish {
-  font-family: 'Alexandria', 'Vazirmatn', sans-serif;
+  font-family: 'Vazirmatn', 'Vazirmatn', sans-serif;
 }
 
 .font-cinzel {

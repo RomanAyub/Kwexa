@@ -3,13 +3,13 @@ import { motion, AnimatePresence } from 'motion/react';
 import { KwexaLogo } from '../brand/KwexaLogo';
 import { NAV_ITEMS } from '../../data/statsData';
 import { useLanguage } from '../../context/LanguageContext';
-import { Menu, X, Phone, Globe, Database, ChevronDown } from 'lucide-react';
+import { Menu, X, Phone, Globe,  ChevronDown } from 'lucide-react';
 
 interface NavbarProps {
   onOpenSchemaModal?: () => void;
 }
 
-export const Navbar: React.FC<NavbarProps> = ({ onOpenSchemaModal }) => {
+export const Navbar: React.FC<NavbarProps> = () => {
   const { language, setLanguage, isRtl, t } = useLanguage();
   const [activeSection, setActiveSection] = useState<string>('hero');
   const [isScrolled, setIsScrolled] = useState<boolean>(false);
@@ -68,7 +68,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSchemaModal }) => {
             className="flex items-center gap-2 group transition-opacity hover:opacity-95"
             aria-label="Kwexa Group Home"
           >
-            <KwexaLogo size="sm" showText={true} />
+            <KwexaLogo size="lg" showText={false} />
           </a>
 
           {/* Desktop Navigation Links */}
@@ -116,17 +116,17 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSchemaModal }) => {
             </button>
 
             {/* Supabase Schema / Architecture modal trigger */}
-            {onOpenSchemaModal && (
+            {/* {  (
               <button
                 id="db-schema-btn"
-                onClick={onOpenSchemaModal}
+                // onClick={onOpenSchemaModal}
                 className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg border border-slate-700/60 bg-slate-900/40 text-xs text-slate-300 hover:text-[#e5be60] hover:border-[#c59d48]/40 transition-all duration-200 cursor-pointer"
                 title="View Supabase Architecture & SQL Migrations"
               >
                 <Database className="w-3.5 h-3.5 text-emerald-400" />
                 <span className="hidden xl:inline text-[11px] font-mono">Supabase</span>
               </button>
-            )}
+            )} */}
 
             {/* Primary Phone / Contact CTA */}
             <a
@@ -135,7 +135,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSchemaModal }) => {
               className="gold-gradient-btn flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-bold text-[#050811] shadow-lg shadow-amber-950/20 hover:scale-[1.02] active:scale-[0.98] transition-transform"
             >
               <Phone className="w-3.5 h-3.5" />
-              <span>{t('پەیوەندی بە دەستەوە بکە', 'Direct Call')}</span>
+              <span>{t('پەیوەندی بکە', 'Direct Call')}</span>
             </a>
           </div>
 
@@ -172,8 +172,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSchemaModal }) => {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.25 }}
-            className="xl:hidden bg-[#070c18]/95 backdrop-blur-2xl border-b border-[#c59d48]/20 px-4 py-6 shadow-2xl"
-          >
+className="xl:hidden max-h-[calc(100vh-80px)] overflow-y-auto bg-[#070c18]/95 backdrop-blur-2xl border-b border-[#c59d48]/20 px-4 py-6 shadow-2xl"          >
             <div className="flex flex-col gap-2">
               {NAV_ITEMS.map((item) => (
                 <a
@@ -196,7 +195,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSchemaModal }) => {
                   <span>+964 750 421 5555</span>
                 </a>
 
-                {onOpenSchemaModal && (
+                {/* {onOpenSchemaModal && (
                   <button
                     onClick={() => {
                       setMobileMenuOpen(false);
@@ -207,7 +206,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSchemaModal }) => {
                     <Database className="w-3.5 h-3.5 text-emerald-400" />
                     <span>Supabase Schema & Settings</span>
                   </button>
-                )}
+                )} */}
               </div>
             </div>
           </motion.div>

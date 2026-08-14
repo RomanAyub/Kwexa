@@ -90,9 +90,14 @@ export const IntroAnimation: React.FC<IntroAnimationProps> = ({ onComplete }) =>
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="relative flex flex-col items-center justify-center text-center z-10 px-6"
         >
-          <KwexaLogo size="hero" showText={false} id="intro-logo" />
+          <KwexaLogo
+  size="hero"
+  showText={false}
+  id="intro-logo"
+  className="scale-[0.75] sm:scale-100 lg:scale-[1.15]"
+/>
 
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.7 }}
@@ -104,7 +109,7 @@ export const IntroAnimation: React.FC<IntroAnimationProps> = ({ onComplete }) =>
             <p className="mt-2 text-sm sm:text-base font-kurdish text-[#d4af55] tracking-widest opacity-90">
               {language === 'ku' ? 'كوێخا گرووپ • هێزێکە لە یەکگرتن و سەرکەوتن' : 'Strength in Unity & Corporate Excellence'}
             </p>
-          </motion.div>
+          </motion.div> */}
 
           {/* Golden Horizontal Accent Line */}
           <motion.div

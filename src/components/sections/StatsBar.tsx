@@ -25,7 +25,7 @@ export const StatsBar: React.FC<StatsBarProps> = ({ stats }) => {
   };
 
   return (
-    <div id="statistics-bar" className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 sm:-mt-12 relative z-20">
+    <div id="statistics-bar" className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 sm:mt-12 relative z-20">
       <div className="luxury-card rounded-2xl p-4 sm:p-6 lg:p-8 shadow-2xl shadow-black/80 border border-[#c59d48]/25 backdrop-blur-xl">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 divide-y sm:divide-y-0 sm:divide-x sm:divide-x-reverse divide-slate-800/80">
           {stats.map((stat, index) => {

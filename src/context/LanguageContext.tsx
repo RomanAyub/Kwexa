@@ -5,8 +5,7 @@ interface LanguageContextType {
   language: SupportedLanguage;
   setLanguage: (lang: SupportedLanguage) => void;
   isRtl: boolean;
-  t: <T extends Record<string, any>>(kuVal: T | string, enVal: T | string) => T | string;
-}
+t: (kuVal: string, enVal: string) => string;}
 
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
@@ -35,9 +34,9 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     }
   }, [language, isRtl]);
 
-  const t = <T extends Record<string, any>>(kuVal: T | string, enVal: T | string): T | string => {
-    return language === 'ku' ? kuVal : enVal;
-  };
+  const t = (kuVal: string, enVal: string): string => {
+  return language === 'ku' ? kuVal : enVal;
+};
 
   return (
     <LanguageContext.Provider value={{ language, setLanguage, isRtl, t }}>

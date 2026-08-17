@@ -2,7 +2,7 @@ import React from 'react';
 import { LeadershipInfo } from '../../types';
 import { useLanguage } from '../../context/LanguageContext';
 import { Award, Shield, CheckCircle, Sparkles } from 'lucide-react';
-
+import signature from '../../../signature.png';
 interface CeoSectionProps {
   leadership: LeadershipInfo;
 }
@@ -44,6 +44,22 @@ export const CeoSection: React.FC<CeoSectionProps> = ({ leadership }) => {
 >
   {t('هاوکار حسن کوێخا', 'Hawkar H.K Rasul')}
 </span>
+{/* Signature Image */}
+<div className="mt-4 flex justify-center">
+  <img
+    src={signature}
+    alt="Hawkar H.K Rasul Signature"
+    className="
+      w-[180px]
+      sm:w-[220px]
+      md:w-[260px]
+      h-auto
+      object-contain
+      opacity-95
+      drop-shadow-lg
+    "
+  />
+</div>
               </div>
 
               {/* Gold Accent Divider */}

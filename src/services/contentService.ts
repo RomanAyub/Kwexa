@@ -39,6 +39,7 @@ export async function fetchSiteData(): Promise<{
       ? (settingsRes.value.data as SiteSettings)
       : INITIAL_SETTINGS;
 
+
     const stats = statsRes.status === 'fulfilled' && statsRes.value.data && statsRes.value.data.length > 0
       ? (statsRes.value.data as StatisticItem[])
       : INITIAL_STATS;
@@ -56,7 +57,7 @@ export async function fetchSiteData(): Promise<{
       : INITIAL_LEADERSHIP;
 
     return {
-      settings,
+     settings,
       content: INITIAL_CONTENT,
       stats,
       divisions,

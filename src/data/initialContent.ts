@@ -8,6 +8,8 @@ export const INITIAL_SETTINGS: SiteSettings = {
   address: 'Gulan St. 121 Bakhtyari, Erbil, Iraq',
   city: 'Erbil',
   country: 'Kurdistan Region, Iraq',
+  our_logo1_path: '',
+  our_logo2_path: ''
 };
 
 export const INITIAL_LEADERSHIP: LeadershipInfo = {
@@ -104,7 +106,7 @@ export const INITIAL_CONTENT: SiteContent = {
     divisions_title_en: 'Our Divisions',
     contact_title_ku: 'ناونیشان و پەیوەندی',
     contact_title_en: 'Direct Contact',
-    rights_ku: 'سەرجەم مافەکان پارێزراون بۆ گرووپی كۆمپانیاكانی كوێخا.',
-    rights_en: 'All rights reserved. KWÊXA GROUP.',
+    rights_ku: ' © 2021  سەرجەم مافەکان پارێزراون بۆ گرووپی کۆمپانیای کوێخا.',
+    rights_en: 'All rights reserved. KWÊXA GROUP @2021.',
   },
 };

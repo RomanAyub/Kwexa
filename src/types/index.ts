@@ -9,6 +9,8 @@ export interface SiteSettings {
   address: string;
   city: string;
   country: string;
+  our_logo1_path: string;
+  our_logo2_path: string;
 }
 
 export interface NavItem {
@@ -20,11 +22,12 @@ export interface NavItem {
 
 export interface StatisticItem {
   id: string;
-  value: string;
+  value_ku: string;
+  value_en: string;
   label_ku: string;
   label_en: string;
-  sublabel_ku?: string;
-  sublabel_en?: string;
+  sublabel_ku: string;
+  sublabel_en: string;
   icon: string;
   order_index: number;
 }

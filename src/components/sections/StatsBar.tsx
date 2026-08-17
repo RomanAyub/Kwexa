@@ -29,7 +29,10 @@ export const StatsBar: React.FC<StatsBarProps> = ({ stats }) => {
       <div className="luxury-card rounded-2xl p-4 sm:p-6 lg:p-8 shadow-2xl shadow-black/80 border border-[#c59d48]/25 backdrop-blur-xl">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 divide-y sm:divide-y-0 sm:divide-x sm:divide-x-reverse divide-slate-800/80">
           {stats.map((stat, index) => {
-            const isWord = stat.value === 'سەرکەوتن';
+            const isWord =
+  language === 'ku'
+    ? stat.value_ku === 'سەرکەوتن'
+    : stat.value_en === 'Success';
 
             return (
               <div
@@ -51,7 +54,7 @@ export const StatsBar: React.FC<StatsBarProps> = ({ stats }) => {
                       isWord ? 'text-2xl sm:text-3xl font-kurdish' : 'text-3xl sm:text-4xl font-outfit'
                     }`}
                   >
-                    {stat.value}
+                   {language === 'ku' ? stat.value_ku : stat.value_en}
                   </span>
                   <span className="text-sm font-semibold text-slate-200 mt-0.5">
                     {t(stat.label_ku, stat.label_en)}

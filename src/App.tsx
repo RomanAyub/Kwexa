@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { X, ChevronLeft, ChevronRight } from 'lucide-react';
 import { LanguageProvider, useLanguage } from './context/LanguageContext';
 import { IntroAnimation } from './components/intro/IntroAnimation';
 import { Navbar } from './components/layout/Navbar';
@@ -47,6 +48,10 @@ const MainAppContent: React.FC = () => {
     });
   }, []);
 
+  function t(arg0: string, arg1: string): React.ReactNode {
+    throw new Error('Function not implemented.');
+  }
+
   return (
     <div className="min-h-screen bg-[#050811] text-slate-100 selection:bg-[#c59d48] selection:text-[#050811] relative">
       {/* Cinematic Logo Opening Animation */}
@@ -76,7 +81,24 @@ const MainAppContent: React.FC = () => {
 
         {/* CEO & Leadership */}
         <CeoSection leadership={siteData.leadership} />
+        {/* Our Logo Section */}
+<div id="our-logo" className="py-20 px-6 text-center">
 
+  {/* Title */}
+  <h2 className="text-4xl font-bold text-[#e5be60] mb-12">
+    {language === 'ku' ? 'لۆگۆی ئێمە' : 'Our Logo'}
+  </h2>
+
+  {/* Single Flip Card */}
+  <div className="flex justify-center">
+
+    <LogoFlipCard
+      language={language}
+    />
+
+  </div>
+
+</div>
         {/* Direct Contact & Inquiries */}
         <ContactSection
           content={siteData.content.contact}
@@ -101,7 +123,196 @@ const MainAppContent: React.FC = () => {
     </div>
   );
 };
+interface LogoFlipCardProps {
+  language: string;
+}
 
+function LogoFlipCard({ language }: LogoFlipCardProps) {
+  const [isFlipped, setIsFlipped] = useState(false);
+
+  return (
+    <div
+      className="w-full max-w-[650px] h-[520px] cursor-pointer"
+      style={{ perspective: '1400px' }}
+      onClick={() => setIsFlipped(!isFlipped)}
+    >
+      <div
+        className={`
+          relative
+          w-full
+          h-full
+          transition-transform
+          duration-700
+          ease-in-out
+          [transform-style:preserve-3d]
+          ${isFlipped ? '[transform:rotateY(180deg)]' : ''}
+        `}
+      >
+
+        {/* ================= FRONT - LOGO 1 ================= */}
+        <div
+          className="
+            absolute
+            inset-0
+            rounded-3xl
+            border
+            border-[#e5be60]/30
+            bg-[#0b1222]
+            p-6
+            sm:p-8
+            shadow-2xl
+            [backface-visibility:hidden]
+            flex
+            items-center
+            justify-center
+            
+          "
+        >
+
+          {/* ئەمە container ـی ناوخۆیە */}
+          <div
+            className="
+              w-full
+              h-full
+              flex
+              flex-col
+              items-center
+              justify-center
+            "
+          >
+
+            {/* Logo */}
+            <img
+              src="https://yjlxobyuacukjqomudxw.supabase.co/storage/v1/object/public/our-logo/our-logo1.jpg"
+              alt={
+                language === 'ku'
+                  ? 'لۆگۆی یەکەم'
+                  : 'First Logo'
+              }
+              className="
+                w-full
+                max-h-[390px]
+                lg:max-h-[330px]
+                object-contain
+                rounded-2xl
+                flex-shrink-0
+              "
+            />
+
+            {/* Button */}
+            {!isFlipped && (
+  <div
+    className="
+  absolute
+  bottom-6
+  left-1/2
+  -translate-x-1/2
+  px-6
+  py-2.5
+  rounded-full
+  bg-[#050811]/90
+  border
+  border-[#e5be60]/40
+  text-[#e5be60]
+  text-sm
+  shadow-lg
+  backdrop-blur-sm
+  z-10
+  whitespace-nowrap
+"
+  >
+    {language === 'ku' ? 'کلیک بکە' : 'Click to flip'}
+  </div>
+)}
+
+          </div>
+        </div>
+
+
+        {/* ================= BACK - LOGO 2 ================= */}
+        <div
+          className="
+            absolute
+            inset-0
+            rounded-3xl
+            border
+            border-[#e5be60]/30
+            bg-[#0b1222]
+            p-6
+            sm:p-8
+            shadow-2xl
+            [backface-visibility:hidden]
+            [transform:rotateY(180deg)]
+            flex
+            items-center
+            justify-center
+          "
+        >
+
+          {/* ئەمەش هەمان container ـە */}
+          <div
+            className="
+              w-full
+              h-full
+              flex
+              flex-col
+              items-center
+              justify-center
+            "
+          >
+
+            {/* Logo 2 */}
+            <img
+              src="https://yjlxobyuacukjqomudxw.supabase.co/storage/v1/object/public/our-logo/our-logo2.png"
+              alt={
+                language === 'ku'
+                  ? 'لۆگۆی دووەم'
+                  : 'Second Logo'
+              }
+              className="
+                w-full
+                max-h-[390px]
+                lg:max-h-[330px]
+                object-contain
+                rounded-2xl
+                flex-shrink-0
+              "
+            />
+
+            {isFlipped && (
+  <div
+    className="
+  absolute
+  bottom-6
+  left-1/2
+  -translate-x-1/2
+  px-6
+  py-2.5
+  rounded-full
+  bg-[#050811]/90
+  border
+  border-[#e5be60]/40
+  text-[#e5be60]
+  text-sm
+  shadow-lg
+  backdrop-blur-sm
+  z-10
+  whitespace-nowrap
+"
+  >
+    {language === 'ku'
+      ? 'کلیک بکە'
+      : 'Click to flip back'}
+  </div>
+)}
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  );
+}
 export default function App() {
   return (
     <LanguageProvider>

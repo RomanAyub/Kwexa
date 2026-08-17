@@ -5,7 +5,7 @@ export const INITIAL_DIVISIONS: CompanyDivision[] = [
     id: 1,
     number: 1,
     slug: 'zoom-media',
-    name_ku: 'زۆم میدیا',
+    name_ku: 'زووم میدیا',
     name_en: 'ZOOM MEDIA',
     subtitle_ku: 'کۆمپانیای ڕێکلام و ئیڤێنتینگ',
     subtitle_en: 'Advertising & Event Production',

@@ -145,7 +145,7 @@ export const Footer: React.FC<FooterProps> = ({ content, settings, divisions }) 
         {/* Copyright Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 text-center sm:text-start">
           <div>
-            © {new Date().getFullYear()} {t(content.rights_ku, content.rights_en)}
+            {t(content.rights_ku, content.rights_en)}
           </div>
           <div className="flex items-center gap-4 text-[11px] text-slate-400">
             <span>Erbil • Kurdistan Region • Iraq</span>

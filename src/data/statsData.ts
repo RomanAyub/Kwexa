@@ -3,7 +3,8 @@ import { StatisticItem, NavItem } from '../types';
 export const INITIAL_STATS: StatisticItem[] = [
   {
     id: 'stat-emp',
-    value: '127+',
+    value_ku: '127+',
+    value_en: '127+', 
     label_ku: 'کارمەند',
     label_en: 'Employees',
     sublabel_ku: 'زۆربەی کارمەندانمان گەنجن',
@@ -13,7 +14,8 @@ export const INITIAL_STATS: StatisticItem[] = [
   },
   {
     id: 'stat-div',
-    value: '8',
+    value_ku: '8',
+value_en: '8',
     label_ku: 'بەش',
     label_en: 'Divisions',
     sublabel_ku: 'گرووپی كۆمپانیاكان',
@@ -23,7 +25,8 @@ export const INITIAL_STATS: StatisticItem[] = [
   },
   {
     id: 'stat-board',
-    value: '10',
+    value_ku: '10',
+value_en: '10',
     label_ku: 'ئەندام',
     label_en: 'Members',
     sublabel_ku: 'دەستەی بەڕێوەبردن',
@@ -31,26 +34,30 @@ export const INITIAL_STATS: StatisticItem[] = [
     icon: 'award',
     order_index: 3,
   },
-  {
-    id: 'stat-excellence',
-    value: 'سەرکەوتن',
-    label_ku: 'ئامانجمان',
-    label_en: 'Excellence',
-    sublabel_ku: 'بەردەوامی و کوالیتی',
-    sublabel_en: 'Continuity & Superior Quality',
-    icon: 'star',
-    order_index: 4,
-  },
+{
+  id: 'stat-excellence',
+  value_ku: 'سەرکەوتن',
+  value_en: 'Success',
+  label_ku: 'ئامانجمان',
+  label_en: 'Our Goal',
+  sublabel_ku: 'بەردەوامی و کوالیتی',
+  sublabel_en: 'Continuity & Superior Quality',
+  icon: 'star',
+  order_index: 4,
+},
 ];
 
 export const NAV_ITEMS: NavItem[] = [
   { id: 'hero', href: '#hero', label_ku: 'سەرەکی', label_en: 'Home' },
   { id: 'about', href: '#about', label_ku: 'دەربارەی ئێمە', label_en: 'About Us' },
   { id: 'divisions', href: '#divisions', label_ku: 'بەشەکان', label_en: 'Divisions' },
-  { id: 'admin-dept', href: '#departments', label_ku: 'بەشی کارگێڕی', label_en: 'Administration' },
-  { id: 'import-dept', href: '#departments', label_ku: 'هاوردەکردن', label_en: 'Import' },
-  { id: 'marketing-dept', href: '#departments', label_ku: 'مارکێتینگ', label_en: 'Marketing' },
-  { id: 'sales-dept', href: '#departments', label_ku: 'فرۆشتن', label_en: 'Sales' },
-  { id: 'leadership', href: '#leadership', label_ku: 'سەرۆکایەتی', label_en: 'Leadership' },
+  
+  
+  {
+    id: 'our-logo',
+    href: '#our-logo',
+    label_ku: 'لۆگۆی ئێمە',
+    label_en: 'Our Logo',
+  },
   { id: 'contact', href: '#contact', label_ku: 'پەیوەندی', label_en: 'Contact' },
 ];

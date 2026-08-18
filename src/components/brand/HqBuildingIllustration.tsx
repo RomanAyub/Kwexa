@@ -24,12 +24,12 @@ export const HqBuildingIllustration: React.FC<{ className?: string }> = ({ class
       <div className="absolute inset-0 bg-gradient-to-r from-[#050811]/70 via-transparent to-transparent opacity-70" />
 
       {/* Live Badge in corner */}
-      <div className="absolute top-4 left-4 sm:top-6 sm:left-6 flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-950/80 backdrop-blur-md border border-[#c59d48]/40 shadow-lg">
-        <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-        <span className="text-[11px] font-medium text-slate-200 tracking-wide">
-          Erbil Headquarters • مەڵبەندی گشتی
-        </span>
-      </div>
+      <div className="absolute top-30 left-4 sm:top-70 sm:left-6 flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-950/80 backdrop-blur-md border border-[#c59d48]/40 shadow-lg">
+  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+  <span className="text-[11px] font-medium text-slate-200 tracking-wide">
+    Erbil Headquarters • مەڵبەندی گشتی
+  </span>
+</div>
     </div>
   );
 };
